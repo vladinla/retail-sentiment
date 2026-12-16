@@ -1,0 +1,86 @@
+name: retail-sentiment
+
+on:
+  schedule:
+    - cron: "0 7 * * 1-5"     # Mon-Fri 10:00 GMT+3 morning capture
+    - cron: "25 7 * * 1-5"    # 10:25 morning catch-up
+    - cron: "0 10 * * 1-5"    # 13:00 GMT+3 midday check
+    - cron: "25 10 * * 1-5"   # 13:25 midday catch-up
+    - cron: "0 17 * * 1-5"    # 20:00 GMT+3 evening check
+    - cron: "25 17 * * 1-5"   # 20:25 evening catch-up
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "morning | midday | evening | export | test-sources"
+        default: "export"
+      date:
+        description: "YYYY-MM-DD (optional, for reruns)"
+        default: ""
+      force:
+        description: "true to force a morning redo or a weekend run"
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retail-sentiment
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Plan the run
+        id: plan
+        shell: bash
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 7 * * 1-5"|"25 7 * * 1-5") PLAN="morning" ;;
+            "0 10 * * 1-5")               PLAN="midday" ;;
+            "25 10 * * 1-5")              PLAN="morning midday" ;;
+            "0 17 * * 1-5")               PLAN="evening" ;;
+            "25 17 * * 1-5")              PLAN="morning evening" ;;
+            *)                            PLAN="${{ github.event.inputs.mode }}" ;;
+          esac
+          echo "plan=$PLAN" >> "$GITHUB_OUTPUT"
+          echo "Running: $PLAN"
+
+      - name: Run
+        env:
+          MYFXBOOK_EMAIL: ${{ secrets.MYFXBOOK_EMAIL }}
+          MYFXBOOK_PASSWORD: ${{ secrets.MYFXBOOK_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        shell: bash
+        run: |
+          EXTRA=""
+          if [ -n "${{ github.event.inputs.date }}" ]; then EXTRA="--date ${{ github.event.inputs.date }}"; fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then EXTRA="$EXTRA --force"; fi
+          for m in ${{ steps.plan.outputs.plan }}; do
+            echo "=== run.py $m $EXTRA ==="
+            python run.py $m $EXTRA
+          done
+
+      - name: Commit results
+        shell: bash
+        run: |
+          git config user.name "sentiment-bot"
+          git config user.email "sentiment-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%d) update"
+            git push
+          fi
