@@ -1,6 +1,8 @@
 name: retail-sentiment
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 7 * * 1-5"     # Mon-Fri 10:00 GMT+3 morning capture
     - cron: "25 7 * * 1-5"    # 10:25 morning catch-up
@@ -51,10 +53,13 @@ jobs:
             "25 10 * * 1-5")              PLAN="morning midday" ;;
             "0 17 * * 1-5")               PLAN="evening" ;;
             "25 17 * * 1-5")              PLAN="morning evening" ;;
-            *)                            PLAN="${{ github.event.inputs.mode }}" ;;
+            *)                            PLAN="${MODE:-export}" ;;
           esac
+          MODE=""
           echo "plan=$PLAN" >> "$GITHUB_OUTPUT"
           echo "Running: $PLAN"
+        env:
+          MODE: ${{ github.event.inputs.mode }}
 
       - name: Run
         env:
