@@ -3,7 +3,7 @@
   "experiment": "Retail sentiment contrarian experiment (paper only, no real trades)",
   "timezone": "Europe/Moscow (GMT+3)",
   "threshold_pct": 70.0,
-  "updated": "2026-12-16 20:38:30 GMT+3",
+  "updated": "2026-12-17 02:21:30 GMT+3",
   "min_win_price_units": {
    "EURUSD": 0.002,
    "USDJPY": 0.2,
@@ -708,5 +708,13 @@
    }
   }
  },
- "failures": []
+ "failures": [
+  {
+   "date": "2026-12-17",
+   "slot": "20:00",
+   "what": "no morning reading",
+   "detail": "the 10:00 capture is missing for this date, nothing to check",
+   "time": "2026-12-17 02:21:30 GMT+3"
+  }
+ ]
 }

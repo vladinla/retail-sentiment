@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 20:38:30 GMT+3",
+ "generated": "2026-12-17 02:21:30 GMT+3",
  "timezone": "GMT+3 (Europe/Moscow)",
  "paper_only": true,
  "threshold_pct": 70.0,
@@ -959,7 +959,15 @@
    }
   }
  },
- "failures": [],
+ "failures": [
+  {
+   "date": "2026-12-17",
+   "slot": "20:00",
+   "what": "no morning reading",
+   "detail": "the 10:00 capture is missing for this date, nothing to check",
+   "time": "2026-12-17 02:21:30 GMT+3"
+  }
+ ],
  "runs": {
   "2026-12-15": {
    "morning_run": {
