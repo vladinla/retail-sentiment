@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 17:31:06 GMT+3",
+ "generated": "2026-12-17 19:11:11 GMT+3",
  "timezone": "GMT+3 (Europe/Moscow)",
  "paper_only": true,
  "threshold_pct": 70.0,
@@ -39,12 +39,12 @@
    "price_10_source": "Swissquote public quote (mid)",
    "price_10_time": "2026-12-17 02:29:21 GMT+3",
    "late_min_10": 0,
-   "price_13": null,
-   "price_13_source": null,
-   "price_13_time": null,
-   "late_min_13": null,
-   "result_13": null,
-   "outcome_13": null,
+   "price_13": 1.070355,
+   "price_13_source": "Swissquote public quote (mid)",
+   "price_13_time": "2026-12-17 19:11:11 GMT+3",
+   "late_min_13": 371,
+   "result_13": -33.3,
+   "outcome_13": "LOSS",
    "price_20": 1.06702,
    "price_20_source": "Swissquote public quote (mid)",
    "price_20_time": "2026-12-17 02:29:24 GMT+3",
@@ -214,12 +214,12 @@
    "price_10_source": "Swissquote public quote (mid)",
    "price_10_time": "2026-12-17 02:29:23 GMT+3",
    "late_min_10": 0,
-   "price_13": null,
-   "price_13_source": null,
-   "price_13_time": null,
-   "late_min_13": null,
-   "result_13": null,
-   "outcome_13": null,
+   "price_13": 3675.465,
+   "price_13_source": "Swissquote public quote (mid)",
+   "price_13_time": "2026-12-17 19:11:11 GMT+3",
+   "late_min_13": 371,
+   "result_13": -4.3,
+   "outcome_13": "LOSS",
    "price_20": 3671.125,
    "price_20_source": "Swissquote public quote (mid)",
    "price_20_time": "2026-12-17 02:29:25 GMT+3",
@@ -249,12 +249,12 @@
    "price_10_source": "Coinbase spot",
    "price_10_time": "2026-12-17 02:29:23 GMT+3",
    "late_min_10": 0,
-   "price_13": null,
-   "price_13_source": null,
-   "price_13_time": null,
-   "late_min_13": null,
-   "result_13": null,
-   "outcome_13": null,
+   "price_13": 45522.35,
+   "price_13_source": "Coinbase spot",
+   "price_13_time": "2026-12-17 19:11:11 GMT+3",
+   "late_min_13": 371,
+   "result_13": -1526.75,
+   "outcome_13": "LOSS",
    "price_20": 43995.595,
    "price_20_source": "Coinbase spot",
    "price_20_time": "2026-12-17 02:29:25 GMT+3",
@@ -776,12 +776,12 @@
    "price_10_source": "Swissquote public quote (mid)",
    "price_10_time": "2026-12-17 02:29:21 GMT+3",
    "late_min_10": 0,
-   "price_13": null,
-   "price_13_source": null,
-   "price_13_time": null,
-   "late_min_13": null,
-   "result_13": null,
-   "outcome_13": null,
+   "price_13": 1.070355,
+   "price_13_source": "Swissquote public quote (mid)",
+   "price_13_time": "2026-12-17 19:11:11 GMT+3",
+   "late_min_13": 371,
+   "result_13": -33.3,
+   "outcome_13": "LOSS",
    "price_20": 1.06702,
    "price_20_source": "Swissquote public quote (mid)",
    "price_20_time": "2026-12-17 02:29:24 GMT+3",
@@ -951,12 +951,12 @@
    "price_10_source": "Swissquote public quote (mid)",
    "price_10_time": "2026-12-17 02:29:23 GMT+3",
    "late_min_10": 0,
-   "price_13": null,
-   "price_13_source": null,
-   "price_13_time": null,
-   "late_min_13": null,
-   "result_13": null,
-   "outcome_13": null,
+   "price_13": 3675.465,
+   "price_13_source": "Swissquote public quote (mid)",
+   "price_13_time": "2026-12-17 19:11:11 GMT+3",
+   "late_min_13": 371,
+   "result_13": -4.3,
+   "outcome_13": "LOSS",
    "price_20": 3671.125,
    "price_20_source": "Swissquote public quote (mid)",
    "price_20_time": "2026-12-17 02:29:25 GMT+3",
@@ -986,12 +986,12 @@
    "price_10_source": "Coinbase spot",
    "price_10_time": "2026-12-17 02:29:23 GMT+3",
    "late_min_10": 0,
-   "price_13": null,
-   "price_13_source": null,
-   "price_13_time": null,
-   "late_min_13": null,
-   "result_13": null,
-   "outcome_13": null,
+   "price_13": 45522.35,
+   "price_13_source": "Coinbase spot",
+   "price_13_time": "2026-12-17 19:11:11 GMT+3",
+   "late_min_13": 371,
+   "result_13": -1526.75,
+   "outcome_13": "LOSS",
    "price_20": 43995.595,
    "price_20_source": "Coinbase spot",
    "price_20_time": "2026-12-17 02:29:25 GMT+3",
@@ -1005,12 +1005,12 @@
   "signals": 14,
   "days": 3,
   "at_13": {
-   "evaluated": 6,
+   "evaluated": 9,
    "wins": 1,
-   "losses": 0,
+   "losses": 3,
    "neutral": 5,
-   "win_rate_pct": 16.7,
-   "avg_result": 120.04
+   "win_rate_pct": 11.1,
+   "avg_result": -93.79
   },
   "at_20": {
    "evaluated": 9,
@@ -1026,12 +1026,12 @@
     "signals": 3,
     "unit": "pips",
     "at_13": {
-     "evaluated": 1,
+     "evaluated": 2,
      "wins": 0,
-     "losses": 0,
+     "losses": 1,
      "neutral": 1,
      "win_rate_pct": 0.0,
-     "avg_result": -7.1
+     "avg_result": -20.2
     },
     "at_20": {
      "evaluated": 2,
@@ -1126,12 +1126,12 @@
     "signals": 1,
     "unit": "USD",
     "at_13": {
-     "evaluated": 0,
+     "evaluated": 1,
      "wins": 0,
-     "losses": 0,
+     "losses": 1,
      "neutral": 0,
-     "win_rate_pct": null,
-     "avg_result": null
+     "win_rate_pct": 0.0,
+     "avg_result": -4.3
     },
     "at_20": {
      "evaluated": 1,
@@ -1146,12 +1146,12 @@
     "signals": 2,
     "unit": "USD",
     "at_13": {
-     "evaluated": 1,
+     "evaluated": 2,
      "wins": 1,
-     "losses": 0,
+     "losses": 1,
      "neutral": 0,
-     "win_rate_pct": 100.0,
-     "avg_result": 737.13
+     "win_rate_pct": 50.0,
+     "avg_result": -394.81
     },
     "at_20": {
      "evaluated": 2,
@@ -1186,12 +1186,12 @@
    "SELL": {
     "signals": 7,
     "at_13": {
-     "evaluated": 2,
+     "evaluated": 5,
      "wins": 0,
-     "losses": 0,
+     "losses": 3,
      "neutral": 2,
      "win_rate_pct": 0.0,
-     "avg_result": -8.4
+     "avg_result": -316.23
     },
     "at_20": {
      "evaluated": 5,
@@ -1255,6 +1255,9 @@
    },
    "evening_run": {
     "finished": "2026-12-17 02:29:25 GMT+3"
+   },
+   "midday_run": {
+    "finished": "2026-12-17 19:11:11 GMT+3"
    }
   }
  }
