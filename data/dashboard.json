@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 22:37:33 GMT+3",
+ "generated": "2026-12-21 22:53:57 GMT+3",
  "timezone": "GMT+3 (Europe/Moscow)",
  "paper_only": true,
  "threshold_pct": 70.0,
@@ -1788,7 +1788,7 @@
     "ig_count": 7
    },
    "midday_run": {
-    "finished": "2026-12-21 22:37:33 GMT+3"
+    "finished": "2026-12-21 22:53:57 GMT+3"
    }
   }
  }
