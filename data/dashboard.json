@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 20:38:05 GMT+3",
+ "generated": "2026-12-23 00:50:03 GMT+3",
  "timezone": "GMT+3 (Europe/Moscow)",
  "paper_only": true,
  "threshold_pct": 70.0,
@@ -1981,6 +1981,13 @@
    "what": "Myfxbook (main source)",
    "detail": "Myfxbook failed after retry, backups used",
    "time": "2026-12-22 02:41:22 GMT+3"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "20:00",
+   "what": "no morning reading",
+   "detail": "the 10:00 capture is missing for this date, nothing to check",
+   "time": "2026-12-23 00:50:03 GMT+3"
   }
  ],
  "runs": {
