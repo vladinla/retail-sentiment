@@ -3,7 +3,7 @@
   "experiment": "Retail sentiment contrarian experiment (paper only, no real trades)",
   "timezone": "Europe/Moscow (GMT+3)",
   "threshold_pct": 70.0,
-  "updated": "2026-12-24 19:56:19 GMT+3",
+  "updated": "2026-12-24 20:23:32 GMT+3",
   "min_win_price_units": {
    "EURUSD": 0.002,
    "USDJPY": 0.2,
@@ -2929,7 +2929,7 @@
     "finished": "2026-12-24 01:01:03 GMT+3"
    },
    "midday_run": {
-    "finished": "2026-12-24 19:56:19 GMT+3"
+    "finished": "2026-12-24 20:23:32 GMT+3"
    }
   }
  },
