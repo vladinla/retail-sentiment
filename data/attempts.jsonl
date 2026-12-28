@@ -23,3 +23,6 @@
 {"time": "2026-12-25 01:03:43 GMT+3", "kind": "sentiment", "source": "myfxbook-http", "ok": false, "detail": "HTTP 403, parsed 0"}
 {"time": "2026-12-25 01:04:43 GMT+3", "kind": "sentiment", "source": "myfxbook-http", "ok": false, "detail": "HTTP 403, parsed 0"}
 {"time": "2026-12-25 01:04:44 GMT+3", "kind": "sentiment", "source": "oanda", "ok": true, "detail": "7 instruments"}
+{"time": "2026-12-28 20:31:54 GMT+3", "kind": "sentiment", "source": "myfxbook-http", "ok": false, "detail": "HTTP 403, parsed 0"}
+{"time": "2026-12-28 20:32:54 GMT+3", "kind": "sentiment", "source": "myfxbook-http", "ok": false, "detail": "HTTP 403, parsed 0"}
+{"time": "2026-12-28 20:32:55 GMT+3", "kind": "sentiment", "source": "oanda", "ok": true, "detail": "7 instruments"}
