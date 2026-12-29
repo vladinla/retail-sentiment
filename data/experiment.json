@@ -3,7 +3,7 @@
   "experiment": "Retail sentiment contrarian experiment (paper only, no real trades)",
   "timezone": "Europe/Moscow (GMT+3)",
   "threshold_pct": 70.0,
-  "updated": "2026-12-29 18:54:06 GMT+3",
+  "updated": "2026-12-29 20:38:19 GMT+3",
   "min_win_price_units": {
    "EURUSD": 0.002,
    "USDJPY": 0.2,
@@ -3711,6 +3711,19 @@
       "result": 0.1,
       "unit": "pips",
       "outcome": "NEUTRAL"
+     },
+     "price_13": {
+      "price": 1.063775,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-29 20:38:17 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 458
+     },
+     "result_13": {
+      "move_price": 0.003815,
+      "result": 38.2,
+      "unit": "pips",
+      "outcome": "WIN"
      }
     },
     "USDJPY": {
@@ -3755,6 +3768,19 @@
      "result_20": {
       "move_price": -0.0035,
       "result": -0.4,
+      "unit": "pips",
+      "outcome": "NEUTRAL"
+     },
+     "price_13": {
+      "price": 162.714,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-29 20:38:18 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 458
+     },
+     "result_13": {
+      "move_price": 0.0735,
+      "result": 7.3,
       "unit": "pips",
       "outcome": "NEUTRAL"
      }
@@ -3803,6 +3829,19 @@
       "result": 0.0,
       "unit": "pips",
       "outcome": "NEUTRAL"
+     },
+     "price_13": {
+      "price": 1.439605,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-29 20:38:18 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 458
+     },
+     "result_13": {
+      "move_price": 0.0049,
+      "result": 49.0,
+      "unit": "pips",
+      "outcome": "WIN"
      }
     },
     "USDCHF": {
@@ -3882,6 +3921,19 @@
       "result": -0.0,
       "unit": "pips",
       "outcome": "NEUTRAL"
+     },
+     "price_13": {
+      "price": 1.273845,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-29 20:38:19 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 458
+     },
+     "result_13": {
+      "move_price": 0.004405,
+      "result": 44.1,
+      "unit": "pips",
+      "outcome": "WIN"
      }
     },
     "XAUUSD": {
@@ -3928,6 +3980,19 @@
       "result": 0.1,
       "unit": "USD",
       "outcome": "NEUTRAL"
+     },
+     "price_13": {
+      "price": 3554.055,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-29 20:38:19 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 458
+     },
+     "result_13": {
+      "move_price": 52.53,
+      "result": 52.53,
+      "unit": "USD",
+      "outcome": "WIN"
      }
     },
     "BTCUSD": {
@@ -3974,6 +4039,19 @@
       "result": -0.0,
       "unit": "USD",
       "outcome": "NEUTRAL"
+     },
+     "price_13": {
+      "price": 48165.37,
+      "source": "Coinbase spot",
+      "time": "2026-12-29 20:38:19 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 458
+     },
+     "result_13": {
+      "move_price": 693.44,
+      "result": 693.44,
+      "unit": "USD",
+      "outcome": "WIN"
      }
     }
    },
@@ -3986,6 +4064,9 @@
    },
    "evening_run": {
     "finished": "2026-12-29 04:10:48 GMT+3"
+   },
+   "midday_run": {
+    "finished": "2026-12-29 20:38:19 GMT+3"
    }
   }
  },
