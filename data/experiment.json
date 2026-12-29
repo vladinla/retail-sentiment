@@ -3,7 +3,7 @@
   "experiment": "Retail sentiment contrarian experiment (paper only, no real trades)",
   "timezone": "Europe/Moscow (GMT+3)",
   "threshold_pct": 70.0,
-  "updated": "2026-12-30 01:36:34 GMT+3",
+  "updated": "2026-12-30 01:46:01 GMT+3",
   "min_win_price_units": {
    "EURUSD": 0.002,
    "USDJPY": 0.2,
@@ -4068,6 +4068,331 @@
    "midday_run": {
     "finished": "2026-12-29 21:11:33 GMT+3"
    }
+  },
+  "2026-12-30": {
+   "date": "2026-12-30",
+   "weekday": "Wednesday",
+   "instruments": {
+    "EURUSD": {
+     "id": "EURUSD",
+     "name": "EUR/USD",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 75.0,
+      "short": 25.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 75.0,
+      "short": 25.0
+     },
+     "ig": {
+      "long": 68.0,
+      "short": 32.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": true,
+     "direction": "SELL",
+     "crowd_side": "long",
+     "price_10": {
+      "price": 1.062685,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:54 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0,
+     "price_20": {
+      "price": 1.062685,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:59 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 0
+     },
+     "result_20": {
+      "move_price": -0.0,
+      "result": -0.0,
+      "unit": "pips",
+      "outcome": "NEUTRAL"
+     }
+    },
+    "USDJPY": {
+     "id": "USDJPY",
+     "name": "USD/JPY",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 27.0,
+      "short": 74.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 27.0,
+      "short": 74.0
+     },
+     "ig": {
+      "long": 27.0,
+      "short": 73.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": true,
+     "direction": "BUY",
+     "crowd_side": "short",
+     "price_10": {
+      "price": 162.7315,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:55 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0,
+     "price_20": {
+      "price": 162.731,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:59 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 0
+     },
+     "result_20": {
+      "move_price": -0.0005,
+      "result": -0.1,
+      "unit": "pips",
+      "outcome": "NEUTRAL"
+     }
+    },
+    "USDCAD": {
+     "id": "USDCAD",
+     "name": "USD/CAD",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 45.0,
+      "short": 55.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 45.0,
+      "short": 55.0
+     },
+     "ig": {
+      "long": 45.0,
+      "short": 55.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": false,
+     "direction": null,
+     "crowd_side": "short",
+     "price_10": {
+      "price": 1.441135,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:56 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0
+    },
+    "USDCHF": {
+     "id": "USDCHF",
+     "name": "USD/CHF",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 71.0,
+      "short": 29.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 71.0,
+      "short": 29.0
+     },
+     "ig": {
+      "long": 71.0,
+      "short": 29.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": true,
+     "direction": "SELL",
+     "crowd_side": "long",
+     "price_10": {
+      "price": 0.868085,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:56 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0,
+     "price_20": {
+      "price": 0.86805,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:46:00 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 0
+     },
+     "result_20": {
+      "move_price": 3.5e-05,
+      "result": 0.4,
+      "unit": "pips",
+      "outcome": "NEUTRAL"
+     }
+    },
+    "GBPUSD": {
+     "id": "GBPUSD",
+     "name": "GBP/USD",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 71.0,
+      "short": 29.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 71.0,
+      "short": 29.0
+     },
+     "ig": {
+      "long": 70.0,
+      "short": 30.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": true,
+     "direction": "SELL",
+     "crowd_side": "long",
+     "price_10": {
+      "price": 1.27354,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:57 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0,
+     "price_20": {
+      "price": 1.273535,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:46:01 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 0
+     },
+     "result_20": {
+      "move_price": 5e-06,
+      "result": 0.0,
+      "unit": "pips",
+      "outcome": "NEUTRAL"
+     }
+    },
+    "XAUUSD": {
+     "id": "XAUUSD",
+     "name": "Gold (XAU/USD)",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 80.0,
+      "short": 20.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 80.0,
+      "short": 20.0
+     },
+     "ig": {
+      "long": 80.0,
+      "short": 20.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": true,
+     "direction": "SELL",
+     "crowd_side": "long",
+     "price_10": {
+      "price": 3543.07,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:45:58 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0,
+     "price_20": {
+      "price": 3543.07,
+      "source": "Swissquote public quote (mid)",
+      "time": "2026-12-30 01:46:01 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 0
+     },
+     "result_20": {
+      "move_price": -0.0,
+      "result": -0.0,
+      "unit": "USD",
+      "outcome": "NEUTRAL"
+     }
+    },
+    "BTCUSD": {
+     "id": "BTCUSD",
+     "name": "Bitcoin (BTC/USD)",
+     "sentiment_ok": true,
+     "sentiment": {
+      "long": 88.0,
+      "short": 12.0,
+      "source": "OANDA client sentiment",
+      "time": "2026-12-30 01:45:45 GMT+3",
+      "backup_used": true
+     },
+     "myfxbook": null,
+     "oanda": {
+      "long": 88.0,
+      "short": 12.0
+     },
+     "ig": {
+      "long": 84.0,
+      "short": 16.0
+     },
+     "oanda_agrees": null,
+     "ig_agrees": true,
+     "selected": true,
+     "direction": "SELL",
+     "crowd_side": "long",
+     "price_10": {
+      "price": 48124.85,
+      "source": "Coinbase spot",
+      "time": "2026-12-30 01:45:58 GMT+3",
+      "attempt_rounds": 1
+     },
+     "late_minutes_10": 0,
+     "price_20": {
+      "price": 48127.86,
+      "source": "Coinbase spot",
+      "time": "2026-12-30 01:46:01 GMT+3",
+      "attempt_rounds": 1,
+      "late_minutes": 0
+     },
+     "result_20": {
+      "move_price": -3.01,
+      "result": -3.01,
+      "unit": "USD",
+      "outcome": "NEUTRAL"
+     }
+    }
+   },
+   "morning_run": {
+    "started": "2026-12-30 01:44:45 GMT+3",
+    "finished": "2026-12-30 01:45:58 GMT+3",
+    "myfxbook_ok": false,
+    "oanda_ok": true,
+    "ig_count": 7
+   },
+   "evening_run": {
+    "finished": "2026-12-30 01:46:01 GMT+3"
+   }
   }
  },
  "failures": [
@@ -4182,6 +4507,13 @@
    "what": "no morning reading",
    "detail": "the 10:00 capture is missing for this date, nothing to check",
    "time": "2026-12-30 01:36:34 GMT+3"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "10:00",
+   "what": "Myfxbook (main source)",
+   "detail": "Myfxbook failed after retry, backups used",
+   "time": "2026-12-30 01:45:45 GMT+3"
   }
  ]
 }
