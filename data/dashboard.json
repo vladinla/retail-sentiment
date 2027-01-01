@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 20:50:18 GMT+3",
+ "generated": "2027-01-01 21:22:59 GMT+3",
  "timezone": "GMT+3 (Europe/Moscow)",
  "paper_only": true,
  "threshold_pct": 70.0,
@@ -4244,7 +4244,7 @@
     "finished": "2027-01-01 01:44:05 GMT+3"
    },
    "midday_run": {
-    "finished": "2027-01-01 20:50:18 GMT+3"
+    "finished": "2027-01-01 21:22:59 GMT+3"
    }
   }
  }
